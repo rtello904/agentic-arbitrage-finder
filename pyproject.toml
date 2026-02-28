@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentic-arbitrage-finder"
+version = "0.1.0"
+description = "Agentic AI pipeline for identifying underpriced marketplace listings and sending digest alerts."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "PyYAML==6.0.2",
+  "openai>=1.0.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["arbitrage_agent"]

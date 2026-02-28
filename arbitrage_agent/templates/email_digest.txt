@@ -1,0 +1,13 @@
+Subject: {{subject}}
+
+Arbitrage opportunities for {{city}} on {{date}}
+
+Top Picks
+{{top_picks}}
+
+Watchlist
+{{watchlist}}
+
+Notes:
+- Gross margin is an estimate before taxes.
+- Review item condition and seller trust before purchasing.

@@ -1,0 +1,46 @@
+city: Jacksonville,FL
+categories:
+  - electronics
+  - furniture
+
+search_terms:
+  electronics:
+    - iphone
+    - macbook
+    - ps5
+    - xbox
+    - tv
+    - laptop
+  furniture:
+    - sofa
+    - couch
+    - dresser
+    - desk
+    - table
+    - chair
+
+cost_assumptions:
+  acquisition_shipping_default: 15
+  resale_shipping_cost: 18
+  resale_fee_pct: 0.12
+  payment_fee_pct: 0.03
+  misc_buffer: 10
+
+ranking_weights:
+  margin: 0.35
+  confidence: 0.25
+  liquidity: 0.20
+  freshness: 0.20
+  uncertainty_penalty: 0.20
+
+digest_top_n: 10
+confidence_threshold: 0.60
+schedule_time_local: "19:00"
+deal_min_discount: 0.30
+deal_min_margin: 100
+
+database_path: data/arbitrage.db
+email_provider: smtp
+smtp_host: smtp.gmail.com
+smtp_port: 587
+ebay_country: US
